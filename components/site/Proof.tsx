@@ -4,6 +4,7 @@ import Image, { type StaticImageData } from 'next/image'
 import { useEffect, useState } from 'react'
 import harshith from '@/public/testimonials/harshith-varma.png'
 import manish from '@/public/testimonials/manish_chetla.jpeg'
+import vijay from '@/public/testimonials/vijay-sai.jpg'
 import { Arrow, SectionHead } from './primitives'
 
 type Client = {
@@ -33,6 +34,15 @@ const CLIENTS: Client[] = [
     quote:
       'You created a clean, modern, and responsive website that perfectly matches my style. The smooth animations, great performance, and attention to detail really stand out.',
     photo: manish,
+  },
+  {
+    name: 'Nuni V Vijay Sai',
+    role: 'AI Engineer',
+    site: 'vijay-sai-portfolio.vercel.app',
+    scope: 'Portfolio site. Design, build, 3D, RAG assistant.',
+    quote:
+      "It's a great portfolio, exactly what I had in mind. The team made it happen, and it looks great. I'm looking forward to collaborating with you on more work.",
+    photo: vijay,
   },
 ]
 

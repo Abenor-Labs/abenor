@@ -6,6 +6,7 @@ Client photos, referenced from `components/acts/Act06Proof.tsx`:
 | ---------------------- | -------------- | ---------- |
 | `harshith-varma.png`   | Harshith Varma | 800×800    |
 | `manish_chetla.jpeg`   | Manish Chetla  | 460×460    |
+| `vijay-sai.jpg`        | Nuni V Vijay Sai | 640×640 (cropped from portfolio portrait) |
 
 Originals go in as-supplied — no need to pre-crop or convert. `Avatar` renders
 them through `next/image`, which resizes and re-encodes to WebP at request
